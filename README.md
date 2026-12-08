@@ -69,3 +69,7 @@ Worker earnings shown in the app are session estimates, not payments. No energy 
 ## About this repository
 
 This repository currently contains the Android release download, this guide and screenshots. Application source code and build instructions are not included here.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
